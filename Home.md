@@ -3,5 +3,6 @@ We are Lilou and Maïté, two students studying Devine at Howest, and for our ba
 ## Project Roles
 **Lilou: Design Lead**
 document organiser
+
 **Maïté: Dev Lead**
 communication
