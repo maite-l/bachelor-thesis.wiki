@@ -8,4 +8,4 @@
 
 * Other communication is done on our collective **Discord Server**. This allows us to keep our communication structured through the means of different channels that have different purposes. Calls between the two of us will also take place here. A reasonable time to react to another's messages during the work day is 2 hours. If anything is urgent, a mention is used to alert the other.
 
-* Each Monday morning, we will both add our Toggl Timesheet to the **Github 'Toggl Timesheet' Wiki Page**. Every Friday, before the end of the day, we each fill in our weekly reflection
+* Each Monday morning, we will both add our Toggl Timesheet to the **Github 'Timesheet' Wiki Page**. Every Friday, before the end of the day, we each fill in our weekly reflection
