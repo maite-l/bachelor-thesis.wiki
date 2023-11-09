@@ -10,4 +10,4 @@
 
 * Each day, we finish by writing down what we did that day on the **Figjam Work Log Board**. This helps us keep track of our process. Next to that, we also review the tasks of the other person that got moved to 'In Review' on the scrum board. This way, we keep each other in the loop about what we did each day.
 
-* Each Monday morning, we will both add our Toggl Timesheet to the **Github 'Timesheet' Wiki Page**. Every Friday, before the end of the day, we each fill in our **weekly reflection**.
+* Each Monday morning, we will both add our Toggl Timesheet to the **Github 'Timesheet' Wiki Page**. Every Friday, we meet with the client at 1.30PM, and before the end of the day, we each fill in our **weekly reflection**.
