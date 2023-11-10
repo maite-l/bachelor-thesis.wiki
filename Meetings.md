@@ -12,6 +12,6 @@ The client was quite happy with the concept ideas that we placed in the 'now' se
 We also planned the meetings for the following weeks, we decided to plan a recurring meeting every Friday. Depending on how the next first meeting goes, this is subject to changes. We agreed to let the client know if we think that we have too much to talk about to fit into the currently scheduled meeting.
 
 # Coach meeting 1
-**10 Nov '23 - 10u30**
+**10 Nov '23 - 10u30**  
 During this first meeting with our coach, he explained his role to us. He explained to us that he is mainly responsible for following up on how the team work and project management is going. This made clear that most of the question we prepared for this meeting weren't really applicable. He gave us the advice to work on our SCRUM-board a bit more in detail, and really make use of all the features it offers, like the different views. Again, we planned in meetings for the following weeks, also on Friday, and this would be right after our meeting with the client. For the questions we had he couldn't answer, which were content- and deliverables-related, he referred us to our Bachelor Thesis Coordinator.
 
