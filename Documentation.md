@@ -34,3 +34,7 @@ The character has multiple goals: informing at locations, navigating between loc
 ## Tech analysis  
 There are a few technical decisions we need to make, including how we are going to bring the character to life and what we want visitors to share on social media.  
 <img width="767" alt="Screenshot 2023-11-13 at 14 54 38" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/23edd891-820c-4ce6-aedb-55ff41d5af1e">
+
+## Design analysis  
+We also defined what we want the design to look like. This will serve as a starting point and rough guidelines to make a styleboard later on.  
+<img width="561" alt="Screenshot 2023-11-13 at 14 58 01" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/1acafff6-44a4-486b-bedf-738fab9dcfdb">
