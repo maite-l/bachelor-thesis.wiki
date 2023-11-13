@@ -6,7 +6,8 @@ We started our process for our bachelor thesis by setting up the spaces and soft
 First of all, we unpacked the briefing: we defined the target audience and an HMW-question as well as a few design principles, before doing some desk research. We looked into the site about the festival that was just launched, and searched for innovative navigation systems used by or developed for events or places like malls. Because the festival partly focuses on Game Tech, we thought this could be an interesting field to take inspiration from, and briefly looked into how players are guided around in games. 
 
 **_HMW question_**  
-<img width="799" alt="Screenshot 2023-11-13 at 11 12 04" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/4db0bb46-3afd-44f8-949f-6e2a8b287602">
+<img width="799" alt="Screenshot 2023-11-13 at 14 52 25" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/e72aa62e-a6c1-41d3-b79c-445984188245">
+
 
 **_Target group definition_**  
 <img width="799" alt="Screenshot 2023-11-13 at 11 10 46" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/f4bd8f6a-0805-492c-a418-a56a28b052d5">
@@ -24,8 +25,12 @@ We took this COCD-box to our client during our first meeting with them and they 
 ## Concept  
 Our final concept is centered around a character. At each location there is an information point at the entrance about how this character can show the visitor around. Each location has a different version of the character, depending on what you can learn at that location. Every time you see the character, you can bring it to life on your smartphone. The character then tells you about the location and what you can find there, a fun fact related to the information at the location, which events are currently going on or are about to start...
 
-At each location you can also collect a badge via the character. This encourages people to collect all badges (similar to completing achievements in games), and therefore visit all locations. Once collected, the badges can also be used to share on social media. This could be in the form of a collage, or an AR filter with your earned badges, or ... .
+At each location you can also collect a badge via the character. This encourages people to collect all badges (similar to completing achievements in games), and therefore visit all locations. Once collected, the badges can also be used to share on social media.
 
 In addition to the specific versions of the character per location, there is an additional version that can be found throughout the streets of Buda Island. This can be used as a guide to find a new location. When you bring this version to life on your smartphone, it asks where you want to go, and based on that, it shows the correct directions.
 
 The character has multiple goals: informing at locations, navigating between locations, encouraging discovery of other locations, and encouraging sharing on social media.
+
+## Tech analysis  
+There are a few technical decisions we need to make, including how we are going to bring the character to life and what we want visitors to share on social media.  
+<img width="767" alt="Screenshot 2023-11-13 at 14 54 38" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/23edd891-820c-4ce6-aedb-55ff41d5af1e">
