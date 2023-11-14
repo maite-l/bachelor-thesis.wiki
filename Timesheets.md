@@ -1,5 +1,6 @@
 # Week 1 (6-12 nov)
 ## Lilou
+![image](https://github.com/maite-l/bachelor-thesis/assets/91065881/23c5a6df-1856-4aba-8f9d-6d8cccc5dacc)
 ## Maïté
 
 # Week 2 (13-19 nov)
