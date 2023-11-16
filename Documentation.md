@@ -38,3 +38,15 @@ There are a few technical decisions we need to make, including how we are going 
 ## Design analysis  
 We also defined what we want the design to look like. This will serve as a starting point and rough guidelines to make a styleboard later on.  
 <img width="561" alt="Screenshot 2023-11-13 at 14 58 01" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/1acafff6-44a4-486b-bedf-738fab9dcfdb">
+
+## Fine-tuning concept
+After receiving peer feedback, we defined points in our concept that weren't really worked out. On those points, we brainstormed a little again to get a more solid grasp on our concept. We also created a user journey map to see if there was anything we missed. This is where we found out our navigation system wasn't the best yet, and we fine-tuned it. After this we wrote a content list to get a clear view on what we need to work on. In addition, we also started lo-fi wireframing.
+
+**_User journey map_** 
+<img width="1412" alt="Screenshot 2023-11-16 at 16 25 54" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/0e21085b-798a-4c06-8088-caf903ccd451">
+
+**_Lo-fi wireframes_** 
+<img width="1247" alt="Screenshot 2023-11-16 at 16 28 33" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/6f7f1e85-bb1b-44d2-bba5-d50081e12fb7">
+<img width="1247" alt="Screenshot 2023-11-16 at 16 28 52" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/c0f12010-6f06-4da9-bc61-7db53e2c497b">
+<img width="1247" alt="Screenshot 2023-11-16 at 16 29 08" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/deb54b29-4f2c-4888-9928-7d0401cb1f07">
+
