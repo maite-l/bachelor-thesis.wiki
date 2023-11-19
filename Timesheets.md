@@ -2,9 +2,10 @@
 ## Lilou
 ![image](https://github.com/maite-l/bachelor-thesis/assets/91065881/23c5a6df-1856-4aba-8f9d-6d8cccc5dacc)
 ## Maïté
-<img width="773" alt="Screenshot 2023-11-14 at 10 33 25" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/365310e3-bba9-4329-af03-c0b2608385a7">
-<img width="773" alt="Screenshot 2023-11-14 at 10 35 01" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/2e440f22-d498-4b7a-bbad-8d9b5e52e2c9">
-<img width="773" alt="Screenshot 2023-11-14 at 10 35 36" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/166cfd32-4981-4a2a-8290-dca4677faacb">
+<img width="770" alt="Screenshot 2023-11-19 at 12 04 29" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/3212a493-9c23-4a19-90e6-6ef5b61482cf">
+<img width="770" alt="Screenshot 2023-11-19 at 12 05 26" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/d29472cf-a936-4344-aa0b-b7ab6a438176">
+<img width="770" alt="Screenshot 2023-11-19 at 12 05 45" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/892fe8aa-4e5d-417f-bab7-91049b042aad">
+
 
 
 
