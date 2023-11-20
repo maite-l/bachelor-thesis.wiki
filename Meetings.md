@@ -21,7 +21,7 @@ In this consult, we went over our tech stack that was already established with o
 
 # Expert loket 1 - Design 
 **17 Nov '23 - 11u00**  
-
+This consult was booked to ask questions about the deliverables, since they don't provide much info and are thus quite confusing. Specifically what the difference was between the design propositions and design style.
 
 # Client meeting 2
 **17 Nov '23 - 13u30**
