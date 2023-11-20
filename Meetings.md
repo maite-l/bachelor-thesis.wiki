@@ -35,5 +35,5 @@ There is a brandboard that has been requested, it will follow. The font can be d
 We also talked about budget and how we would make the physical versions of the characters, as this would depend on it. They don't have a clear view on the budget yet, but this will also follow.
 
 # Coach meeting 2
-**17 Nov '23 - 14u30**
+**17 Nov '23 - 14u30**  
 During this second coach meeting, we mainly got the feedback to elaborate our project board on Github. This was to avoid doing double work and to make sure we were working as efficiently as possible.
