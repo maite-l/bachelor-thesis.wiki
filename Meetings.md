@@ -13,6 +13,27 @@ We also planned the meetings for the following weeks, we decided to plan a recur
 
 # Coach meeting 1
 **10 Nov '23 - 10u30**
-
 During this first meeting with our coach, he explained his role to us. He explained to us that he is mainly responsible for following up on how the team work and project management is going. This made clear that most of the question we prepared for this meeting weren't really applicable. He gave us the advice to work on our SCRUM-board a bit more in detail, and really make use of all the features it offers, like the different views. Again, we planned in meetings for the following weeks, also on Friday, and this would be right after our meeting with the client. For the questions we had he couldn't answer, which were content- and deliverables-related, he referred us to our Bachelor Thesis Coordinator.
 
+# Expert loket 1 - Development 
+**17 Nov '23 - 11u00**  
+In this consult, we went over our tech stack that was already established with our development teacher. He gave us some pointers to improve it, by suggesting things we could possible use libraries for that we just haven't stumbled upon. This would save us time in the long run. 
+
+# Expert loket 1 - Design 
+**17 Nov '23 - 11u00**  
+
+
+# Client meeting 2
+**17 Nov '23 - 13u30**
+* **What option do you prefer to make the connection between the physical character and the website?**  
+They prefer the NFC tags as this is more user friendly: there's less steps to complete, it's less confusing and people don't have to have a website open yet.
+* **What will be found at the locations that weren't mentioned in the presentation we got sent?**  
+At the Leieboorden and the Broeltowers there will be and installation done by Hurae about the future, and the MEMENTO festival will also do something with rope. In one of the Broeltowers there will be and interactive minigame by Vives. We have to make sure we still place characters/infopoints at these locations, but we have to make sure that it doesn't clash with those installations.
+* **What are the limits for deviating from the style on the website?**  
+There is a brandboard that has been requested, it will follow. The font can be different but stick as close to it as possible.
+
+We also talked about budget and how we would make the physical versions of the characters, as this would depend on it. They don't have a clear view on the budget yet, but this will also follow.
+
+# Coach meeting 2
+**17 Nov '23 - 14u30**
+During this second coach meeting, we mainly got the feedback to elaborate our project board on Github. This was to avoid doing double work and to make sure we were working as efficiently as possible.
