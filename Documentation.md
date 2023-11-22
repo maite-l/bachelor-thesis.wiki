@@ -71,6 +71,6 @@ When talking to the same character for a second time, the conversation could sta
 
 ## Tech stack choice
 It was time to finalise the the choices for the tech stack. With some advice from our development teacher and in with the technologies the client preferred, we ended up with this tech stack. The 8th Wall tool is still up for debate, as this is a paid tool, and we don't know yet what the budget will be.
-<img width="522" alt="Screenshot 2023-11-22 at 11 22 02" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/b5908123-48a0-4b67-ac7a-435333d39b46">
-<img width="522" alt="Screenshot 2023-11-22 at 11 22 27" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/a22aa0a4-c5d9-4df2-a5d6-2f2edb198254">
+<img width="687" alt="Screenshot 2023-11-22 at 11 24 24" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/9ba767a8-061d-4399-8a6f-190aed67d391">
+<img width="687" alt="Screenshot 2023-11-22 at 11 24 52" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/061638b9-4020-4f34-8abb-406a0f3c58a4">
 
