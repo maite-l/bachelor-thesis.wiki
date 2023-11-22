@@ -79,6 +79,8 @@ To define the style a bit further, we made a styleboard. This will likely need a
 ![Styleboard](https://github.com/maite-l/bachelor-thesis/assets/91065881/f71214d2-9424-40b6-a299-b78ca26e55f4)
 Before starting to design all the assets for the characters, some initial design experiments were done around character design. By making a collection of sketches to find a fitting style for the character's look and how the style would be inplemented.
 ![Character sketches](https://github.com/maite-l/bachelor-thesis/assets/91065881/e9452d62-0889-4798-9498-d475e2befa73)
-Next to character design experiments, some style tests on a wireframe were done as well to test out color hierarchy, fonts, etc...
+Some style tests on a mid fi wireframe were done as well to test out color hierarchy, fonts, whether the style was fitting with FTI or not etc...
+![Character sketches](https://github.com/maite-l/bachelor-thesis/assets/91065881/90934fbd-87fb-468c-81ca-280b76268146)
+
 
 
