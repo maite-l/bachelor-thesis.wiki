@@ -39,8 +39,27 @@ There are a few technical decisions we need to make, including how we are going 
 We also defined what we want the design to look like. This will serve as a starting point and rough guidelines to make a styleboard later on.  
 <img width="561" alt="Screenshot 2023-11-13 at 14 58 01" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/1acafff6-44a4-486b-bedf-738fab9dcfdb">
 
+
+# Week 2
 ## Fine-tuning concept
 After receiving peer feedback, we defined points in our concept that weren't really worked out. On those points, we brainstormed a little again to get a more solid grasp on our concept. We also created a user journey map to see if there was anything we missed. This is where we found out our navigation system wasn't the best yet, and we fine-tuned it. After this we wrote a content list to get a clear view on what we need to work on. In addition, we also started lo-fi wireframing.
+
+These are some things that we refined or added to our concept:
+* **Instructions for visitors: what will this look like?**  
+We first had some sort of booth in mind, but this seemed a bit redundant, as we could just display the info that the character provides on the booth. In addition, the concept isn't that hard to grasp that we need a full booth for it. We decided on having flyers at every location, as well as posters. Before the festival starts, we want to let the possible visitors know about the guide through social media posts.  
+In case we want to use image recognition to make the connection between the physical character and the website, we can also include a QR code as entry point to the website.  
+We will have to make sure even not tech-savvy visitor will grasp how the connection between character and website works, so we'll probably include illustrated instructions for this.
+* **Navigation system: where will visitors find directions right after they exit a location?**  
+Our initial idea of just have navigation characters scattered across the island doesn't really hold up in this scenario. If people are already lost or looking for something, they're not going to be helped by having to look for something else.  
+We decided that the navigation character conversation will be a page on the website you can access without having to find a physical character. We will still keep the physical navigation characters, but we will place them mostly at the entry points of the island. This way they can act as a welcoming guide for visitors just arriving, or they can spark interest for people just passing by that don't know about the festival.
+* **Extra interactions: will visitors that don't own a smartphone be able to interact with the character in another way?**  
+We came up with a simple additional interaction. There would be a button next to or on the character. When pressed, an audio clip would play and tell the visitor a shortened version of the info provided by the digital version of the character. They could also suggest the visitor to, if they are able, visit the website for more information.  
+Because this is a feature that is only an extra addition, we are putting it in the backlog for now. 
+* **Extra features**  
+Throughout our refining process, we thought of some small extra things we could incorporate to make everything a bit more fun.  
+We could include extra badges, inspired by hidden achievements. For example, when you've collected every badge, you receive a superbadge, or you also receive a badge when talking to your first navigation character. We are however not sure about the feasibility of this, as the eventual filter might get too crowded if there are too many badges on it.  
+For each badge collected, there could be a detail page, containing info of when and where you collected it, the fun fact that you learned about and the version of the character that gave it to you.  
+When talking to the same character for a second time, the conversation could start with a fun little extra thing the character says.
 
 **_User journey map_** 
 <img width="1412" alt="Screenshot 2023-11-16 at 16 25 54" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/0e21085b-798a-4c06-8088-caf903ccd451">
@@ -49,4 +68,9 @@ After receiving peer feedback, we defined points in our concept that weren't rea
 <img width="1247" alt="Screenshot 2023-11-16 at 16 28 33" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/6f7f1e85-bb1b-44d2-bba5-d50081e12fb7">
 <img width="1247" alt="Screenshot 2023-11-16 at 16 28 52" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/c0f12010-6f06-4da9-bc61-7db53e2c497b">
 <img width="1247" alt="Screenshot 2023-11-16 at 16 29 08" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/deb54b29-4f2c-4888-9928-7d0401cb1f07">
+
+## Tech stack choice
+It was time to finalise the the choices for the tech stack. With some advice from our development teacher and in with the technologies the client preferred, we ended up with this tech stack. The 8th Wall tool is still up for debate, as this is a paid tool, and we don't know yet what the budget will be.
+<img width="522" alt="Screenshot 2023-11-22 at 11 22 02" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/b5908123-48a0-4b67-ac7a-435333d39b46">
+<img width="522" alt="Screenshot 2023-11-22 at 11 22 27" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/a22aa0a4-c5d9-4df2-a5d6-2f2edb198254">
 
