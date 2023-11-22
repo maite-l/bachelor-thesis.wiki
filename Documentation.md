@@ -77,3 +77,8 @@ It was time to finalise the the choices for the tech stack. With some advice fro
 ## Design style and experiments
 To define the style a bit further, we made a styleboard. This will likely need another iteration as we are still waiting for the official branding guide of our client. To test the style we came up with so far, we also conducted a few style tests by applying the style to the lo-fi wireframes and started experimenting with designs for our character.
 ![Styleboard](https://github.com/maite-l/bachelor-thesis/assets/91065881/f71214d2-9424-40b6-a299-b78ca26e55f4)
+Before starting to design all the assets for the characters, some initial design experiments were done around character design. By making a collection of sketches to find a fitting style for the character's look and how the style would be inplemented.
+![Character sketches](https://github.com/maite-l/bachelor-thesis/assets/91065881/e9452d62-0889-4798-9498-d475e2befa73)
+Next to character design experiments, some style tests on a wireframe were done as well to test out color hierarchy, fonts, etc...
+
+
