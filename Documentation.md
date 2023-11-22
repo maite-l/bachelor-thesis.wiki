@@ -74,3 +74,5 @@ It was time to finalise the the choices for the tech stack. With some advice fro
 <img width="687" alt="Screenshot 2023-11-22 at 11 24 24" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/9ba767a8-061d-4399-8a6f-190aed67d391">
 <img width="687" alt="Screenshot 2023-11-22 at 11 24 52" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/061638b9-4020-4f34-8abb-406a0f3c58a4">
 
+## Design style and experiments
+To define the style a bit further, we made a styleboard. This will likely need another iteration as we are still waiting for the official branding guide of our client. To test the style we came up with so far, we also conducted a few style tests by applying the style to the lo-fi wireframes and started experimenting with designs for our character.
