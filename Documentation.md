@@ -81,8 +81,11 @@ To define the style a bit further, we made a styleboard. This will likely need a
 Before starting to design all the assets for the characters, some initial design experiments were done around character design. By making a collection of sketches to find a fitting style for the character's look and how the style would be inplemented.
 ![Character sketches](https://github.com/maite-l/bachelor-thesis/assets/91065881/e9452d62-0889-4798-9498-d475e2befa73)  
 
-Some style tests on a mid fi wireframe were done as well to test out color hierarchy, fonts, whether the style was fitting with FTI or not etc...
+Some style tests on a mid-fi wireframe were done as well to test out color hierarchy, fonts, whether the style was fitting with FTI or not etc...
 ![Character sketches](https://github.com/maite-l/bachelor-thesis/assets/91065881/90934fbd-87fb-468c-81ca-280b76268146)
 
+# Week 3
+## Start of development
+Starting the development of this project began with reading up on Next.js. We were not yet familiar with this framework, so we started out by reading a lot of documentation. Afterwards, we also followed their tutorial on starting your first Next.js app. Something that we struggled with, was the recently introduced App router. This is a new feature that leverages React Server Components, which improves performance. Because this is a very new feature, the documentation wasn't that thorough about it, and it was also not yet used in the tutorial we followed. However, the docs stated that it is recommended to use the App router instead of the previous Pages router, so by watching a few video's and reading a couple articles, we made sure to mostly understand the concept.
 
-
+To get to know the libraries we were planning on using, for each of them we made a demo. Of course here, there were also a couple challenges to tackle. For the conversational UI, we found react-simple-chatbot perfectly fit our needs. It's made for react, the conversation can be written out in a clear JSON object and it's quite customisable. Implementing this demo seemed to be going well, until components started rendering twice. There were errors in the console, so we tried looking into solving those, but they came from the library itself, so no luck there. Thinking there was no way to fix it, we looked into implementing other chatbots, but all of these either weren't made for react, which made implementing them complicated, or were too complex for our need which made implementing them quite difficult as well. In the end we found the solution to the problem from the first library, hidden in YouTube comments. We were very happy we got over this obstacle, and fleshed out the demo a bit to have a quick reference for the future.
