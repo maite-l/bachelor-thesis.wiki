@@ -1,6 +1,7 @@
 # Week 1 (6-12 nov)
 ## Lilou
-![image](https://github.com/maite-l/bachelor-thesis/assets/91065881/23c5a6df-1856-4aba-8f9d-6d8cccc5dacc)
+<img width="681" alt="Screenshot 2023-11-27 at 18 45 49" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/2a6a256f-8412-4720-9ae2-344aa733ddb3">
+
 ## Maïté
 <img width="681" alt="Screenshot 2023-11-19 at 12 04 29" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/3212a493-9c23-4a19-90e6-6ef5b61482cf">
 <img width="681" alt="Screenshot 2023-11-19 at 12 05 26" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/d29472cf-a936-4344-aa0b-b7ab6a438176">
