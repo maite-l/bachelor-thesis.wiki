@@ -101,6 +101,16 @@ Something that was included in the original mind-ar-js library but not the react
 
 An essential part of the filter, is a feature that allows the users to take pictures with it. This proved to be more difficult than expected. To achieve this html2canvas seemed like a good option. This however didn't include the most important part of the filter: the three.js part. We figured out this was because we had to turn the preserveDrawingBuffer on. A complexer problem is that when the 'screenshot' gets taken, the filter doesn't line up with the image from the camera. This is something we haven't been able to fix this week. In addition, resizing the window also resizes the model of the filter. We'll have to look into this as well next week.
 
+
+## Design: Setting up wireframes
+**Conversation flowchart**
+**Mid-fi Wireframes**
+**High-fi Wireframes**
+
+## Design: Character details
+**Naming and description brainstorming**
+**Character variants**
+
 # Week 4
 ## Development: setting up the data system
 To store all the information used in the conversations, we are using simple JSON files. For each location there is a separate file for all the info. This way we can create slugs from the titles of the files and make use of dynamic routing, which gets rid of a lot of code repetition. In addition, we want to provide info about current or future events at each location. Because it would be pointless to tell the user about events that have passed or events too far into the future, we want to dynamically insert info into the conversation based on the current date and time. For this we wrote some logic to compare the current date and time to the date and time of the event, and write custom messages based on that.
