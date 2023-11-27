@@ -104,22 +104,28 @@ An essential part of the filter, is a feature that allows the users to take pict
 
 ## Design: Setting up wireframes
 
-**Conversation flow**
-We made a conversation flowchart, to visualise and structure how the conversation flow would go, this way making the wireframes would go much smoother.
+**Conversation flow**  
+We made a conversation flowchart, to visualise and structure how the conversation flow of the chatbot would go, this way making the wireframes would go much smoother.
 <img width="976" alt="Screenshot 2023-11-27 at 20 00 53" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/f2a3aac2-fdf0-4ba9-bb10-f025fb744c6b">
 
-**Mid-fi wireframes**
-We updated the low-fi wireframes we previously made to mid-fi, to be able to make a more clear construction of the website and to see what more things could be improved or added to the wireframes.
+**Mid-fi wireframes**  
+We updated the low-fi wireframes we previously made to mid-fi, to make a more clear view of the website, to see wha things could be improved or added to the wireframes.
 <img width="778" alt="Screenshot 2023-11-27 at 20 04 05" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/159a8f14-2171-4262-8a78-140f204ff009">
 
-**High-fi Wireframes**
-Then from those mid-fi wireframes we made the high-fi wireframes, with more detailed text content in them. Then when they were kind of put down, we put comments on parts that could be improved/changed to make a second version with the improvements implemented later.
+**High-fi Wireframes**  
+Then from those mid-fi wireframes we made the high-fi wireframes, with more detailed text content. Then when the mobile version was mainly put down, we put comments on parts that could be improved/changed to make a second version with the improvements implemented later and also the tablet version.
 <img width="778" alt="Screenshot 2023-11-27 at 20 06 33" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/1a93cb09-15dc-439b-8e58-b5b53e34ac7f">
 
 
 ## Design: Character details
-**Naming and description brainstorming**
-**Character variants**
+**Naming and description brainstorming**  
+We made a schema to visualise the different characters in our concept, and what they stand for. Also doing a small naming brainstorm to come up with a fitting base name + variants for the name to go with the different versions. We have not been able to fully fill in all the info yet, since we still have limiting info about certain events or locations.
+<img width="498" alt="Screenshot 2023-11-27 at 20 21 19" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/db59d07b-6ae8-4e97-9cd9-27d29d275406">
+
+**Character variants**  
+We are also still experimenting a bit with the character, currently focusing on one design which seemed most fun and fitting to the concept and making variants of that one. We are waiting for the client to give us a green light on the character design we want to go for.
+<img width="812" alt="Screenshot 2023-11-27 at 20 28 20" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/37125647-d6ac-45c6-8571-228356839849">
+<img width="812" alt="Screenshot 2023-11-27 at 20 31 57" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/6bdea7ff-7cd9-41fe-bbd4-774731a54ed8">
 
 # Week 4
 ## Development: setting up the data system
