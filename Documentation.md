@@ -103,9 +103,19 @@ An essential part of the filter, is a feature that allows the users to take pict
 
 
 ## Design: Setting up wireframes
+
 **Conversation flowchart**
+We made a conversation flowchart, to visualise and structure how the conversation flow would go, this way making the wireframes would go much smoother.
+<img width="976" alt="Screenshot 2023-11-27 at 20 00 53" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/f2a3aac2-fdf0-4ba9-bb10-f025fb744c6b">
+
 **Mid-fi Wireframes**
+We updated the low-fi wireframes we previously made to mid-fi, to be able to make a more clear construction of the website and to see what more things could be improved or added to the wireframes.
+<img width="778" alt="Screenshot 2023-11-27 at 20 04 05" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/159a8f14-2171-4262-8a78-140f204ff009">
+
 **High-fi Wireframes**
+Then from those mid-fi wireframes we made the high-fi wireframes, with more detailed text content in them. Then when they were kind of put down, we put comments on parts that could be improved/changed to make a second version with the improvements implemented later.
+<img width="778" alt="Screenshot 2023-11-27 at 20 06 33" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/1a93cb09-15dc-439b-8e58-b5b53e34ac7f">
+
 
 ## Design: Character details
 **Naming and description brainstorming**
