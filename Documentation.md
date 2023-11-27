@@ -104,11 +104,11 @@ An essential part of the filter, is a feature that allows the users to take pict
 
 ## Design: Setting up wireframes
 
-**Conversation flowchart**
+**Conversation flow**
 We made a conversation flowchart, to visualise and structure how the conversation flow would go, this way making the wireframes would go much smoother.
 <img width="976" alt="Screenshot 2023-11-27 at 20 00 53" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/f2a3aac2-fdf0-4ba9-bb10-f025fb744c6b">
 
-**Mid-fi Wireframes**
+**Mid-fi wireframes**
 We updated the low-fi wireframes we previously made to mid-fi, to be able to make a more clear construction of the website and to see what more things could be improved or added to the wireframes.
 <img width="778" alt="Screenshot 2023-11-27 at 20 04 05" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/159a8f14-2171-4262-8a78-140f204ff009">
 
