@@ -2,9 +2,9 @@
 ## Lilou
 ![image](https://github.com/maite-l/bachelor-thesis/assets/91065881/23c5a6df-1856-4aba-8f9d-6d8cccc5dacc)
 ## Maïté
-<img width="770" alt="Screenshot 2023-11-19 at 12 04 29" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/3212a493-9c23-4a19-90e6-6ef5b61482cf">
-<img width="770" alt="Screenshot 2023-11-19 at 12 05 26" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/d29472cf-a936-4344-aa0b-b7ab6a438176">
-<img width="770" alt="Screenshot 2023-11-19 at 12 05 45" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/892fe8aa-4e5d-417f-bab7-91049b042aad">
+<img width="681" alt="Screenshot 2023-11-19 at 12 04 29" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/3212a493-9c23-4a19-90e6-6ef5b61482cf">
+<img width="681" alt="Screenshot 2023-11-19 at 12 05 26" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/d29472cf-a936-4344-aa0b-b7ab6a438176">
+<img width="681" alt="Screenshot 2023-11-19 at 12 05 45" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/892fe8aa-4e5d-417f-bab7-91049b042aad">
 
 
 # Week 2 (13-19 nov)
@@ -13,15 +13,19 @@
 <img width="681" alt="Screenshot 2023-11-20 at 11 09 33" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/dccd8435-dfd0-4d5b-aae7-09a9695816d1">
 
 ## Maïté
-<img width="881" alt="Screenshot 2023-11-20 at 11 14 14" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/fc31abdf-d841-497a-890c-0c894d9d4d6b">
+<img width="681" alt="Screenshot 2023-11-20 at 11 14 14" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/fc31abdf-d841-497a-890c-0c894d9d4d6b">
 ">
-<img width="881" alt="Screenshot 2023-11-20 at 11 15 24" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/9d6c4c38-c30f-4c46-87d6-fb3508a27dd4">
-<img width="881" alt="Screenshot 2023-11-20 at 11 15 43" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/268ed10e-ad5a-4de6-b8d7-e7ef4f31e8e8">
+<img width="681" alt="Screenshot 2023-11-20 at 11 15 24" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/9d6c4c38-c30f-4c46-87d6-fb3508a27dd4">
+<img width="681" alt="Screenshot 2023-11-20 at 11 15 43" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/268ed10e-ad5a-4de6-b8d7-e7ef4f31e8e8">
 
 
 # Week 3 (20-26 nov)
 ## Lilou
 ## Maïté
+<img width="681" alt="Screenshot 2023-11-27 at 09 49 28" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/8633507a-f1c3-46dd-ae3c-2690b795132a">
+<img width="681" alt="Screenshot 2023-11-27 at 09 49 58" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/1f383a3e-0406-4acc-9355-27c30bf5da92">
+<img width="681" alt="Screenshot 2023-11-27 at 09 50 16" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/8086bdb7-e2a1-439a-9398-4394cc6ae493">
+
 
 # Week 4 (27nov - 3dec)
 ## Lilou
