@@ -21,6 +21,10 @@
 
 # Week 3 (20-26 nov)
 ## Lilou
+<img width="681" alt="Screenshot 2023-11-27 at 18 38 45" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/3ab9d2d7-5dfe-4fcd-9561-616f3254fcc4">
+<img width="681" alt="Screenshot 2023-11-27 at 18 38 54" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/ee3bc9b1-b03d-4a25-993f-469cf3d971b9">
+
+
 ## Maïté
 <img width="681" alt="Screenshot 2023-11-27 at 09 49 28" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/8633507a-f1c3-46dd-ae3c-2690b795132a">
 <img width="681" alt="Screenshot 2023-11-27 at 09 49 58" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/1f383a3e-0406-4acc-9355-27c30bf5da92">
