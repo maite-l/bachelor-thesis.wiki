@@ -132,7 +132,10 @@ We are also still experimenting a bit with the character, currently focusing on 
 To store all the information used in the conversations, we are using simple JSON files. For each location there is a separate file for all the info. This way we can create slugs from the titles of the files and make use of dynamic routing, which gets rid of a lot of code repetition. In addition, we want to provide info about current or future events at each location. Because it would be pointless to tell the user about events that have passed or events too far into the future, we want to dynamically insert info into the conversation based on the current date and time. For this we wrote some logic to compare the current date and time to the date and time of the event, and write custom messages based on that.
 
 ## Development: advancement of the demos
-Both the chatbot demo and the AR filter demo still had some issues. For the filter, like mentioned before, we were still struggling with the picture-taking part. Our first approach to fix the alignment issue was changing the CSS right before 'taking the picture', and then changing it back to the original.  
+Both the chatbot demo and the AR filter demo still had some issues that needed fixing or improvement.  
+
+**AR filter**
+For the filter, like mentioned before, we were still struggling with the picture-taking part. Our first approach to fix the alignment issue, was changing the CSS right before 'taking the picture', and then changing it back to the original.  
 ``` 
 const handleTakeImage = async () => {
 
@@ -204,3 +207,6 @@ const handleTakeImage = async () => {
   document.body.appendChild(container);
 };
 ```
+
+**Chatbot**
+In the chatbot demo, there were no real issues, but there was something we wanted to improve. For UX purposes, we wanted to differentiate between primary and secondary options through styling. Sadly there wasn't nothing in the API that allowed us to style individual options. We tried to pass html as the label for the option and this actually seemed to work, until the option was clicked. The other option was to write a custom component that behaved like the regular options step and add a prop to determine the styling. After some trial and error, we got this working. However, with fixing this UX issue, we created another one. Usually when clicking an option, a step on the user side is triggered to reflect what was clicked, further enhancing the conversational feel. With our custom component this wasn't the case. We read through a bunch of Github issues on the library repo, and found that this was a feature was requested several times, but sadly wasn't implemented, and also no other solution was proposed. 
