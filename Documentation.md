@@ -130,3 +130,73 @@ We are also still experimenting a bit with the character, currently focusing on 
 # Week 4
 ## Development: setting up the data system
 To store all the information used in the conversations, we are using simple JSON files. For each location there is a separate file for all the info. This way we can create slugs from the titles of the files and make use of dynamic routing, which gets rid of a lot of code repetition. In addition, we want to provide info about current or future events at each location. Because it would be pointless to tell the user about events that have passed or events too far into the future, we want to dynamically insert info into the conversation based on the current date and time. For this we wrote some logic to compare the current date and time to the date and time of the event, and write custom messages based on that.
+
+## Development: advancement of the demos
+Both the chatbot demo and the AR filter demo still had some issues. For the filter, like mentioned before, we were still struggling with the picture-taking part. Our first approach to fix the alignment issue was changing the CSS right before 'taking the picture', and then changing it back to the original.  
+`  const handleTakeImage = async () => {
+
+    const videoStyle = document.querySelector('video').style;
+    videoStyle.marginLeft = 'none';
+    videoStyle.objectFit = 'cover';
+    videoStyle.width = '100%';
+
+    const image = document.getElementById('image'),
+      canvas = await html2canvas(image),
+      data = canvas.toDataURL('image/jpg'),
+      link = document.createElement('a');
+    link.href = data;
+    link.download = 'image.jpg';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    videoStyle.width = 'auto';
+
+  }`  
+
+This worked, but only partly. The library doesn't support certain CSS properties, 'object-fit' being one of them. This defaulted to this property being set to 'fill', which of course squishes or widens the image. This meant we had to take a different approach. Our next idea worked: because the alignment was the problem, we figured we could just take a picture of the camera input and one of the 3D model, and then align them ourselves. Capturing the camera input worked right away using html2canvas, but with the model there was a problem. The result of capturing the 3D model had a white background. First we just overlayed the images with a 'mix-blend-mode: multiply' on the 3D model image, but this of course didn't look great, and would mean would definitely not be able to use white in our model. However, it did show us that our assumption was right and that we could align the images correctly ourselves afterwards.  
+When looking for a library to 'take a picture', we also found another one called 'dom-to-image'. We quickly stepped away from that one however, because this one couldn't capture the video element used for the camera input. But when stumbling upon the background problem, we remembered the 3D layer captured by this library did seem to have a transparent background. This proved to be true! So for our final function to take a picture, we ended up combining the two libraries to capture each layer, and then correctly aligning them ourselves again in a new container.  
+`  const handleTakeImage = async () => {
+    const ARView = document.getElementById('ARView');
+
+    // Get the video and filter elements
+    const video = ARView.querySelector('video');
+    const filter = ARView.querySelector('canvas');
+
+    // html2canvas to get the video as an image (dom-to-image doesn't support video element)
+    const canvasV = await html2canvas(video);
+    const dataV = canvasV.toDataURL('image/jpg');
+
+    // dom-to-image to get the filter as an image (html2canvas doesn't support transparency in canvas element)
+    const dataF = await domtoimage.toPng(filter);
+
+    // create a container div to hold the images
+    const container = document.createElement('div');
+    // add styling to position the images on top of each other
+    container.style.display = 'grid';
+    container.style.overflow = 'hidden';
+    container.style.gridTemplateColumns = '1fr';
+    container.style.gridTemplateRows = '1fr';
+    container.style.justifyContent = 'center';
+    container.style.alignItems = 'center';
+    container.style.justifyItems = 'center';
+    container.style.transform = 'scaleX(-1)';
+    container.classList.add('image');
+
+    // Create img elements for the images
+    const imgV = document.createElement('img');
+    imgV.src = dataV;
+    imgV.style.gridColumn = '1';
+    imgV.style.gridRow = '1';
+    const imgF = document.createElement('img');
+    imgF.src = dataF;
+    imgF.style.gridColumn = '1';
+    imgF.style.gridRow = '1';
+
+    // Append images to the container
+    container.appendChild(imgV);
+    container.appendChild(imgF);
+
+    // Append the container to the body
+    document.body.appendChild(container);
+  };`
