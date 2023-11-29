@@ -209,4 +209,11 @@ const handleTakeImage = async () => {
 ```
 
 **Chatbot**  
-In the chatbot demo, there were no real issues, but there was something we wanted to improve. For UX purposes, we wanted to differentiate between primary and secondary options through styling. Sadly there wasn't nothing in the API that allowed us to style individual options. We tried to pass html as the label for the option and this actually seemed to work, until the option was clicked. The other option was to write a custom component that behaved like the regular options step and add a prop to determine the styling. After some trial and error, we got this working. However, with fixing this UX issue, we created another one. Usually when clicking an option, a step on the user side is triggered to reflect what was clicked, further enhancing the conversational feel. With our custom component this wasn't the case. We read through a bunch of Github issues on the library repo, and found that this was a feature was requested several times, but sadly wasn't implemented, and also no other solution was proposed. 
+In the chatbot demo, there were no real issues, but there was something we wanted to improve. For UX purposes, we wanted to differentiate between primary and secondary options through styling. Sadly there wasn't nothing in the API that allowed us to style individual options. We tried to pass html as the label for the option and this actually seemed to work, until the option was clicked. The other option was to write a custom component that behaved like the regular options step and add a prop to determine the styling. After some trial and error, we got this working. However, with fixing this UX issue, we created another one. Usually when clicking an option, a step on the user side is triggered to reflect what was clicked, further enhancing the conversational feel. With our custom component this wasn't the case. We read through a bunch of Github issues on the library repo, and found that this was a feature was requested several times, but sadly wasn't implemented, and also no other solution was proposed.
+
+## Design: prototyping
+**Prototyping high-fi wireframes**  
+**Mobile & tablet design**  
+**Character design**  
+
+
