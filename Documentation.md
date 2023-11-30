@@ -215,5 +215,3 @@ In the chatbot demo, there were no real issues, but there was something we wante
 **Prototyping high-fi wireframes**  
 **Mobile & tablet design**  
 **Character design**  
-
-
