@@ -37,3 +37,10 @@ We also talked about budget and how we would make the physical versions of the c
 # Coach meeting 2
 **17 Nov '23 - 14u30**  
 During this second coach meeting, we mainly got the feedback to elaborate our project board on Github. This was to avoid doing double work and to make sure we were working as efficiently as possible.
+
+# Expert loket 1 - Development 
+**1 Dec '23 - 10u00**  
+
+
+# Expert loket 1 - Design 
+**1 Dec '23 - 09u30**  
