@@ -45,5 +45,7 @@ During this second coach meeting, we mainly got the feedback to elaborate our pr
 # Expert loket 1 - Design 
 **1 Dec '23 - 09u30**  
 In this consult we showed what we currently have, which is the high-fi wireframes and a  first iteration of the designed prototypes + some character designs. Focusing mainly on the character designs, since those are a very prominent part of the concept and should be fitting for the target audience and concept.  
+   
 **Feedback**  
+   
 The characters fit the style, but are leaning more toward a younger audience. And the fact that the characters are robots is a bit top of mind, the event is all about technology & games so it could be more unique.
