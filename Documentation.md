@@ -215,3 +215,29 @@ In the chatbot demo, there were no real issues, but there was something we wante
 **Prototyping high-fi wireframes**  
 **Mobile & tablet design**  
 **Character design**  
+
+## Development: integrating chatbot in project
+Creating the chatbot demo gave us a solid understanding of how this library is used and how we can implement features that we will need. With the demo finished, we could incorporate it now into the project. This posed us with another couple of challenges; like mentioned before, we are using JSON files to store all the info and avoid code repetition. In our demo, we figured out that we will need functions inside this info to add info to localstorage to keep track of the badges collected and locations visited, and also custom components for things like a map to guide users to the location they're looking for. Because the custom components don't need interactivity, they were just written as JSX inside the component property of the chatbot component. Of course, in JSON, functions and JSX aren't supported. That meant we had to find a workaround.  
+For the custom component, we turned the JSX into regular HTML, and made a string out of that. Because we know we'll only use the component property for simple components, and thus the component property key won't hold anything else than HTML strings, we go through the all the objects, and turn the string value of the component property into HTML using dangerouslySetInnerHTML. For the functions, we have a similar approach. In the demo, stored the function in the trigger property because this was one of the few properties that supports functions, and it seemed logical as we could just return the id of the next step. To make this work in the JSON file, we turned the trigger property into an object that holds the function name and its arguments. Then again, we also go over each object and if trigger property has a function with the value of "addToLocalStorage", we return that function for the trigger property instead of the object.  
+We then end up with this code to turn our original parsed JSON file into a usable object for the chatbot component.  
+```
+    steps = steps.map(step => {
+        const { trigger, component, ...rest } = step;
+
+        // if there is a component property, parse it as html
+        if (component) {
+            let content = step.component;
+            rest.component = (
+                <div dangerouslySetInnerHTML={{ __html: content }}></div>
+            );
+        }
+        // if the trigger is a function, add function in trigger
+        if (trigger && trigger.function === "addToLocalStorage") {
+            rest.trigger = () => addToLocalStorage(trigger.arguments.trigger, trigger.arguments.key, trigger.arguments.value);
+        } else if (trigger) {
+            rest.trigger = trigger;
+        }
+
+        return rest;
+    });
+```
