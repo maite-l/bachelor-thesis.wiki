@@ -218,7 +218,9 @@ In the chatbot demo, there were no real issues, but there was something we wante
 
 ## Development: integrating chatbot in project
 Creating the chatbot demo gave us a solid understanding of how this library is used and how we can implement features that we will need. With the demo finished, we could incorporate it now into the project. This posed us with another couple of challenges; like mentioned before, we are using JSON files to store all the info and avoid code repetition. In our demo, we figured out that we will need functions inside this info to add info to localstorage to keep track of the badges collected and locations visited, and also custom components for things like a map to guide users to the location they're looking for. Because the custom components don't need interactivity, they were just written as JSX inside the component property of the chatbot component. Of course, in JSON, functions and JSX aren't supported. That meant we had to find a workaround.  
+
 For the custom component, we turned the JSX into regular HTML, and made a string out of that. Because we know we'll only use the component property for simple components, and thus the component property key won't hold anything else than HTML strings, we go through the all the objects, and turn the string value of the component property into HTML using dangerouslySetInnerHTML. For the functions, we have a similar approach. In the demo, stored the function in the trigger property because this was one of the few properties that supports functions, and it seemed logical as we could just return the id of the next step. To make this work in the JSON file, we turned the trigger property into an object that holds the function name and its arguments. Then again, we also go over each object and if trigger property has a function with the value of "addToLocalStorage", we return that function for the trigger property instead of the object.  
+
 We then end up with this code to turn our original parsed JSON file into a usable object for the chatbot component.  
 ```
     steps = steps.map(step => {
@@ -241,3 +243,6 @@ We then end up with this code to turn our original parsed JSON file into a usabl
         return rest;
     });
 ```
+
+## Development: testing NFC tags
+Due to a late post delivery, we could test our NFC tags a few days later than planned. We chose to work with NFC Tools to write our tags. This was an app with decent reviews, available for the Android phone we are using. The process of writing was quite straightforward, and it was also easy to lock and unlock the tags to prevent visitors from tampering with them. After writing one, we tried to tap it with two different smartphones. Luckily this worked like expected: without an app installed. On one phone, the linked site opened right away, on the other there was a notification that linked to the site. Something that we'll have to take into account is that the setting for reading NFC tags might be disabled, so we'll have to communicate about this in the explanation of our concept to visitors. Something else that will have to be clear is that the phone has to be unlocked when trying to tap an NFC tag, and that the spot that scans it can differ per phone.
