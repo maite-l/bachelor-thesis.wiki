@@ -34,6 +34,9 @@
 
 # Week 4 (27nov - 3dec)
 ## Lilou
+<img width="681" alt="Screenshot 2023-12-04 at 11 43 26" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/a87654ec-4b08-477a-a3e6-b497e295cbbf">
+<img width="681" alt="Screenshot 2023-12-04 at 11 43 34" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/2eba7965-b502-419d-8a26-84af0b144a58">
+
 ## Maïté
 ![Screenshot 2023-12-04 at 09 30 55](https://github.com/maite-l/bachelor-thesis/assets/115659658/fa869e41-bae7-40be-b48a-0eae4b3f9f0f)
 ![Screenshot 2023-12-04 at 09 31 38](https://github.com/maite-l/bachelor-thesis/assets/115659658/047fef22-1adc-475f-aaed-07958808c88e)
