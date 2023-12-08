@@ -46,11 +46,11 @@ In this consult we showed what we currently have, which is the high-fi wireframe
 The characters fit the style, but are leaning more toward a younger audience. And the fact that the characters are robots is a bit top of mind, the event is all about technology & games so it could be more unique.
 
 # Client meeting 4
-**1 Dec '23 - 13u00**
+**1 Dec '23 - 13u00**  
 Because we didn't get a reply to our e-mail from the week before, we again asked the same questions as the week before, so about the style guide and assets. Sadly, the answer to these questions were that they don't know or don't have the extra assets we would like. Right before this meeting, we also pitched our concept to them and some stakeholders as well. This meant we didn't have to update them on progress in this meeting. We did get told that we are doing a good job and that they liked the direction we are going in.
 
 # Client meeting 5
-**8 Dec '23 - 13u30**
+**8 Dec '23 - 13u30**  
 Because the project was coming along nicely from the development side, we were able to let the client test what we had so far. At this point we had an NFC tag programmed to open up the conversation with a location character. The site also already had the navigation conversation and the badge overview page. When seeing the page open up, the client reacted excitedly, which was very nice to see. Next to that we also showed our characters, which were mostly finished, which was also met with positive reaction.
 
 Additionally, we got some more info on the practical side of the festival, which was nice to further define the content for our conversations. Another thing we talked about was the budget. We were asked to make a cost estimate for both finishing our bachelor thesis, and also for actually implementing the project when the time of the festival rolls around. 
