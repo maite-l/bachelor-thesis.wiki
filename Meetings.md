@@ -11,10 +11,6 @@ The client was quite happy with the concept ideas that we placed in the 'now' se
 
 We also planned the meetings for the following weeks, we decided to plan a recurring meeting every Friday. Depending on how the next first meeting goes, this is subject to changes. We agreed to let the client know if we think that we have too much to talk about to fit into the currently scheduled meeting.
 
-# Coach meeting 1
-**10 Nov '23 - 10u30**  
-During this first meeting with our coach, he explained his role to us. He explained to us that he is mainly responsible for following up on how the team work and project management is going. This made clear that most of the question we prepared for this meeting weren't really applicable. He gave us the advice to work on our SCRUM-board a bit more in detail, and really make use of all the features it offers, like the different views. Again, we planned in meetings for the following weeks, also on Friday, and this would be right after our meeting with the client. For the questions we had he couldn't answer, which were content- and deliverables-related, he referred us to our Bachelor Thesis Coordinator.
-
 # Expert loket 1 - Development 
 **17 Nov '23 - 11u00**  
 In this consult, we went over our tech stack that was already established with our development teacher. He gave us some pointers to improve it, by suggesting things we could possible use libraries for that we just haven't stumbled upon. This would save us time in the long run. 
@@ -34,17 +30,27 @@ There is a brandboard that has been requested, it will follow. The font can be d
 
 We also talked about budget and how we would make the physical versions of the characters, as this would depend on it. They don't have a clear view on the budget yet, but this will also follow.
 
-# Coach meeting 2
-**17 Nov '23 - 14u30**  
-During this second coach meeting, we mainly got the feedback to elaborate our project board on Github. This was to avoid doing double work and to make sure we were working as efficiently as possible.
+# Client meeting 3
+**24 Nov '23**
+This meeting was canceled as the client had their hands full with something else this week. Instead we agreed to send an e-mail with our questions and updates on where we are in the project. The questions mainly concerned the style guide and assets we had received prior.
 
-# Expert loket 1 - Development 
+# Expert loket 2 - Development 
 **1 Dec '23 - 10u00**  
+For this consult we did not have many specific questions, so we showed our progress to our development teacher. We got the suggestion to look into the Web Share API to share the pictures taken with the AR filter right away. The main question we did have was how to deploy our project. As we have no previous experience with Next.js, we also have no experience with deploying it. Our usual way of working with Combell would not be applicable, mainly because of server side rendering. Luckily Next.js has their own service for deployment, which in our case worked fine. If this would not have worked, we also got some other recommendations.
 
-
-# Expert loket 1 - Design 
+# Expert loket 2 - Design 
 **1 Dec '23 - 09u30**  
-In this consult we showed what we currently have, which is the high-fi wireframes and a  first iteration of the designed prototypes + some character designs. Focusing mainly on the character designs, since those are a very prominent part of the concept and should be fitting for the target audience and concept.  
+In this consult we showed what we currently have, which is the high-fi wireframes and a first iteration of the designed prototypes + some character designs. Focusing mainly on the character designs, since those are a very prominent part of the concept and should be fitting for the target audience and concept.  
    
 **Feedback**  
 The characters fit the style, but are leaning more toward a younger audience. And the fact that the characters are robots is a bit top of mind, the event is all about technology & games so it could be more unique.
+
+# Client meeting 4
+**1 Dec '23 - 13u00**
+Because we didn't get a reply to our e-mail from the week before, we again asked the same questions as the week before, so about the style guide and assets. Sadly, the answer to these questions were that they don't know or don't have the extra assets we would like. Right before this meeting, we also pitched our concept to them and some stakeholders as well. This meant we didn't have to update them on progress in this meeting. We did get told that we are doing a good job and that they liked the direction we are going in.
+
+# Client meeting 5
+**8 Dec '23 - 13u30**
+Because the project was coming along nicely from the development side, we were able to let the client test what we had so far. At this point we had an NFC tag programmed to open up the conversation with a location character. The site also already had the navigation conversation and the badge overview page. When seeing the page open up, the client reacted excitedly, which was very nice to see. Next to that we also showed our characters, which were mostly finished, which was also met with positive reaction.
+
+Additionally, we got some more info on the practical side of the festival, which was nice to further define the content for our conversations. Another thing we talked about was the budget. We were asked to make a cost estimate for both finishing our bachelor thesis, and also for actually implementing the project when the time of the festival rolls around. 
