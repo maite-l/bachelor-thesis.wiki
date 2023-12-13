@@ -255,3 +255,26 @@ Another deployment error was related to the library we're using for the AR filte
 
 ## Development: start of styling
 Most of the rest of this week consisted of writing new react components and css for them. We are using css modules for the first time, which has been really useful for scoped styling. 
+
+# Week 6
+## Development: more deployment errors
+During the testing in week 5, we found out that the picture functionality of the AR filter wasn't working like it's supposed to on mobile Apple devices. Sort of luckily, the same error was occurring on the Safari browser on our Macbooks, so we could debug it there. We found out the problem came from the second library we brought in to take screen-captures of the DOM (dom-to-image). There was no real error message we could get clues from, so we opted to look for a new solution that got rid of this library again. Our original problem that caused us to switch to this dom-to-image, was that the original library, html2canvas, rendered the AR filter with a white background. After looking a bit more into this library, we found out that there is a property we could set to determine the background colour. Simply putting that to null made the background transparent and the image usable for layering.  
+This is what the final simplified, working code looks like. Compared to the last code snippet on this topic, there are some more differences than the one we just talked about, but this is simply because at this point we've taken more advantage of React, so useState really came in handy here.  
+```
+    const handleTakeImage = async () => {
+        const ARView = document.getElementById('ARView');
+
+        // Get the video and filter elements
+        const video = ARView.querySelector('video');
+        const filter = ARView.querySelector('canvas');
+
+        const canvasV = await html2canvas(video);
+        const dataV = canvasV.toDataURL('image/jpg');
+
+        const canvasF = await html2canvas(filter, { backgroundColor: null });
+        const dataF = canvasF.toDataURL('image/jpg');
+
+        setImageV(dataV);
+        setImageF(dataF);
+    };
+```
