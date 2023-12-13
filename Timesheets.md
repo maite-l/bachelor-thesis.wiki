@@ -43,6 +43,9 @@
 
 # Week 5 (4-10 dec)
 ## Lilou
+<img width="681" alt="Screenshot 2023-12-13 at 09 51 28" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/fc0ad7a8-6a3d-4fd2-9ea6-84dd1441a831">
+<img width="681" alt="Screenshot 2023-12-13 at 09 51 40" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/1ba8143e-5eba-4510-8184-24f05e1f739d">
+
 ## Maïté
 <img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/19c35904-1369-4912-9b8e-5b9acc4e51fd">
 <img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/2f325ac4-10d6-4670-9f61-cbfe094bdf9c">
