@@ -47,9 +47,9 @@
 <img width="681" alt="Screenshot 2023-12-13 at 09 51 40" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/1ba8143e-5eba-4510-8184-24f05e1f739d">
 
 ## Maïté
-<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/19c35904-1369-4912-9b8e-5b9acc4e51fd">
-<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/2f325ac4-10d6-4670-9f61-cbfe094bdf9c">
-<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/29bbc393-d410-4c89-95c5-0fff60a08e14">
+<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/3d083896-2126-4e08-a475-3be29193c0dd">
+<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/c05a357b-ae52-4404-bcf2-835fb885adbd">
+<img width="774" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/55f10eae-f57c-44d2-8c39-7ebd7549d000">
 
 # Week 6 (11-17 dec)
 ## Lilou
