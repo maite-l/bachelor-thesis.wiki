@@ -63,3 +63,8 @@ Next to the suggestion, we got a few question, but saw them all coming. They wer
 # Expert loket 3 - Design 
 **15 Dec '23 - 10u00**  
 
+
+# Client meeting 6
+**15 Dec '23 - 13u30**  
+At the time our sixth and final meeting with the client, we already had a mostly finished product to show. The only functionality not integrated yet was the filter changing based on the badges collected. In addition, some assets still had to be animated, causing some blank spaces. Our client understood and was very happy with the almost finished result.  
+In addition to showing our progress, we also discussed the practical side of the physical character, in case questions about this would come up during jury. We got the information that to hang up the characters in the buildings, drilling any holes in the walls would not be allowed. During a previous event they organised, they used very strong double sided tape, which could also be used for our characters. In the streets, it would be allowed to hang characters on light poles. Alternatively, stands could possibly be used.  
