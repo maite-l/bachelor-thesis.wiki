@@ -31,7 +31,7 @@ There is a brandboard that has been requested, it will follow. The font can be d
 We also talked about budget and how we would make the physical versions of the characters, as this would depend on it. They don't have a clear view on the budget yet, but this will also follow.
 
 # Client meeting 3
-**24 Nov '23**
+**24 Nov '23**  
 This meeting was canceled as the client had their hands full with something else this week. Instead we agreed to send an e-mail with our questions and updates on where we are in the project. The questions mainly concerned the style guide and assets we had received prior.
 
 # Expert loket 2 - Development 
