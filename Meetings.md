@@ -51,6 +51,15 @@ Because we didn't get a reply to our e-mail from the week before, we again asked
 
 # Client meeting 5
 **8 Dec '23 - 13u30**  
-Because the project was coming along nicely from the development side, we were able to let the client test what we had so far. At this point we had an NFC tag programmed to open up the conversation with a location character. The site also already had the navigation conversation and the badge overview page. When seeing the page open up, the client reacted excitedly, which was very nice to see. Next to that we also showed our characters, which were mostly finished, which was also met with positive reaction.
-
+Because the project was coming along nicely from the development side, we were able to let the client test what we had so far. At this point we had an NFC tag programmed to open up the conversation with a location character. The site also already had the navigation conversation and the badge overview page. When seeing the page open up, the client reacted excitedly, which was very nice to see. Next to that we also showed our characters, which were mostly finished, which was also met with positive reaction.  
 Additionally, we got some more info on the practical side of the festival, which was nice to further define the content for our conversations. Another thing we talked about was the budget. We were asked to make a cost estimate for both finishing our bachelor thesis, and also for actually implementing the project when the time of the festival rolls around. 
+
+
+# Expert loket 3 - Development 
+**15 Dec '23 - 9u00**  
+At this point in the project, we had finished most of the development of the website. Luckily, there were no real problems, so we showed our teacher where we were at. We got the recommendation to maybe add the functionality to add the website to the homepage of the user's phone, to provide an easy way to open the website back up when needed. This could also give a finished feel to our project, as it kind of simulates an app without having to download an app.  
+Next to the suggestion, we got a few question, but saw them all coming. They were about the errors that kept logging when showing the project. As they were not causing any actual issues, we decided to not prioritise these, but we'll get around to it in the last, upcoming week.
+
+# Expert loket 3 - Design 
+**15 Dec '23 - 10u00**  
+
