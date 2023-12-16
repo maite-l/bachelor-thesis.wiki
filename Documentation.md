@@ -262,7 +262,7 @@ During the testing in week 5, we found out that the picture functionality of the
 This is what the final simplified, working code looks like. Compared to the last code snippet on this topic, there are some more differences than the one we just talked about, but this is simply because at this point we've taken more advantage of React, so useState really came in handy here.  
 ```
     const handleTakeImage = async () => {
-        const ARView = document.getElementById('ARView');
+       const ARView = arFilterRef.current;
 
         // Get the video and filter elements
         const video = ARView.querySelector('video');
