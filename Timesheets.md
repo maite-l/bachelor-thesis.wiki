@@ -54,6 +54,9 @@
 # Week 6 (11-17 dec)
 ## Lilou
 ## Maïté
+<img width="772" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/85e71d89-68e3-4801-b3a6-4504df998107">
+<img width="772" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/a39b7953-7535-44a2-ab15-4bf0876ac157">
+<img width="772" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/cdc4a1b6-401e-402b-86ec-6b06f490db7f">
 
 # Week 7 (18-22 dec)
 ## Lilou
