@@ -53,6 +53,8 @@
 
 # Week 6 (11-17 dec)
 ## Lilou
+<img width="772" alt="Screenshot 2023-12-18 at 12 37 06" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/5daeefd5-a10c-4d42-95e0-ff79b1a67c8a">
+
 ## Maïté
 <img width="772" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/85e71d89-68e3-4801-b3a6-4504df998107">
 <img width="772" alt="image" src="https://github.com/maite-l/bachelor-thesis/assets/115659658/a39b7953-7535-44a2-ab15-4bf0876ac157">
