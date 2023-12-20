@@ -224,9 +224,9 @@ This started of with a bunch of colour hierarchy tests again to decide which col
 Then after these colour testings we started doing other pages in that chosen style, both for mobile as tablet and making iterations on those, also making it prototyped to put up for a user testing to see early on what features can be improved. From this we learned and decided that changing the top navigation to a bottom navigation is a better option
 <img width="1006" alt="Screenshot 2023-12-20 at 02 29 27" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/3990bd33-7771-4959-ba5c-211624f1c3a9">
 <img width="1006" alt="Screenshot 2023-12-20 at 02 29 36" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/930f9f8d-e4a9-452c-8702-1f0fe5c2276d">
-<img width="430" alt="Screenshot 2023-12-20 at 02 39 49" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/7fd71298-e8e6-4ccc-a7df-68e
+<img width="430" alt="Screenshot 2023-12-20 at 02 39 49" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/7fd71298-e8e6-4ccc-a7df-68e3e8f42a33">
 <img width="670" alt="Screenshot 2023-12-20 at 02 43 37" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/24122ed3-19d6-4a08-9e0c-1ec8ba7e3d44">
-3e8f42a33">
+
 
 
 **Character design**  
