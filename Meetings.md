@@ -61,7 +61,8 @@ At this point in the project, we had finished most of the development of the web
 Next to the suggestion, we got a few question, but saw them all coming. They were about the errors that kept logging when showing the project. As they were not causing any actual issues, we decided to not prioritise these, but we'll get around to it in the last, upcoming week.
 
 # Expert loket 3 - Design 
-**15 Dec '23 - 10u00**  
+**15 Dec '23 - 10u00**
+During this consult we didn't have any specific questions, we showed our 3D designs and some of the iterations to display the badges with the head. With this we got some useful suggestions on how to dynamically display the badges. The initial plan was to put the badges onto a sort of hat, so that it's like patches, but because they have to fit on the hat the badges were quite small. 
 
 
 # Client meeting 6
