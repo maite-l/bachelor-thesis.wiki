@@ -322,3 +322,6 @@ To be able to start on the 3D filter, the badges had to be ready so we quickly l
 
 ## Design: Character animations   
 
+# Week 7
+## Development: finishing up
+The last few days of the project were spent adding in assets and making sure the 3D model works. In addition, we took a critical look at our project structure, and cleaned this up a bit. The biggest rework was is the data structure of the json files. We were keeping the info for the conversation and badges in separate files. This caused us to have doubles of some of the info, which of course is not good at all. We reworked the json files into one file per location plus one for the navigation conversation, and added all of the badge info in there, so we weren't repeating any data anywhere.
