@@ -213,8 +213,25 @@ In the chatbot demo, there were no real issues, but there was something we wante
 
 ## Design: prototyping
 **Prototyping high-fi wireframes**  
+We finished up the second version of the high-fi wireframes and prototyped them to test out the interactivity of it, and so that maite could easily see how she needed to link certain things in her code.
+<img width="1327" alt="Screenshot 2023-12-20 at 02 19 17" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/a4db1086-7795-4b63-8765-beaf028b0f41">
+
 **Mobile & tablet design**  
+After finishing the wireframes we started designing the mobile website.
+This started of with a bunch of colour hierarchy tests again to decide which colours we wanted most prominent and what not.
+<img width="1296" alt="Screenshot 2023-12-20 at 02 24 54" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/f8ec173e-1a2d-40be-b36a-87457676846c">
+<img width="1296" alt="Screenshot 2023-12-20 at 02 25 05" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/421effdc-79d4-4772-a7e4-1635a718567f">
+Then after these colour testings we started doing other pages in that chosen style, both for mobile as tablet and making iterations on those, also making it prototyped to put up for a user testing to see early on what features can be improved. From this we learned and decided that changing the top navigation to a bottom navigation is a better option
+<img width="1006" alt="Screenshot 2023-12-20 at 02 29 27" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/3990bd33-7771-4959-ba5c-211624f1c3a9">
+<img width="1006" alt="Screenshot 2023-12-20 at 02 29 36" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/930f9f8d-e4a9-452c-8702-1f0fe5c2276d">
+<img width="430" alt="Screenshot 2023-12-20 at 02 39 49" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/7fd71298-e8e6-4ccc-a7df-68e
+<img width="670" alt="Screenshot 2023-12-20 at 02 43 37" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/24122ed3-19d6-4a08-9e0c-1ec8ba7e3d44">
+3e8f42a33">
+
+
 **Character design**  
+For the character design we made a few more versions to put into the first initial iterations of the designed prototype.
+<img width="675" alt="Screenshot 2023-12-20 at 02 31 30" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/990af9d7-07eb-434e-ad85-45d9c9c6f5e8">
 
 ## Development: integrating chatbot in project
 Creating the chatbot demo gave us a solid understanding of how this library is used and how we can implement features that we will need. With the demo finished, we could incorporate it now into the project. This posed us with another couple of challenges; like mentioned before, we are using JSON files to store all the info and avoid code repetition. In our demo, we figured out that we will need functions inside this info to add info to localstorage to keep track of the badges collected and locations visited, and also custom components for things like a map to guide users to the location they're looking for. Because the custom components don't need interactivity, they were just written as JSX inside the component property of the chatbot component. Of course, in JSON, functions and JSX aren't supported. That meant we had to find a workaround.  
@@ -256,6 +273,17 @@ Another deployment error was related to the library we're using for the AR filte
 ## Development: start of styling
 Most of the rest of this week consisted of writing new react components and css for them. We are using css modules for the first time, which has been really useful for scoped styling. 
 
+## Design: Finishing character design   
+This week was much more focused on the character design and finishing up making a character fitting for each location so that we could have these displayable for the testing moment.
+<img width="943" alt="Screenshot 2023-12-20 at 02 34 37" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/4d270b96-a04c-4541-bbfa-7e830b931f0b">
+
+## Design: Starting badge design  
+Next to the character design we also made some tests for the badges, iterating on some different badge styles to see what fits the concept best.
+<img width="854" alt="Screenshot 2023-12-20 at 02 52 47" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/76b6515a-f84a-45d0-ab88-f1e2f1c50871">
+
+## Design: Mobile & tablet design   
+After changing to a bottom navigation we made further iterations for the mobile and tablet design. Also improving the hierarchy and flow of the chatbot with what we learned out of the user testing. It was important that everything was prototyped for the testing moment.
+
 # Week 6
 ## Development: more deployment errors
 During the testing in week 5, we found out that the picture functionality of the AR filter wasn't working like it's supposed to on mobile Apple devices. Sort of luckily, the same error was occurring on the Safari browser on our Macbooks, so we could debug it there. We found out the problem came from the second library we brought in to take screen-captures of the DOM (dom-to-image). There was no real error message we could get clues from, so we opted to look for a new solution that got rid of this library again. Our original problem that caused us to switch to this dom-to-image, was that the original library, html2canvas, rendered the AR filter with a white background. After looking a bit more into this library, we found out that there is a property we could set to determine the background colour. Simply putting that to null made the background transparent and the image usable for layering.  
@@ -283,3 +311,14 @@ When we thought we had finally solved all related to the picture taking function
 
 ## Development: other errors
 When navigating from the page with the AR filter to another one, we were getting a 'RuntimeError: abort' error. We supposed it had to do with the filter not being cleaned up properly. The library for the filter has a function 'stopTracking'. When we ran that and navigated to another page, we had successfully gotten rid of the error. The difficulty is running the function automatically at the right time. We tried running this function in the return of a useEffect, supposedly running it right before the component unmounts, but there it couldn't find the reference we had set to the filter. So far we have not found a solution for this, but luckily the user can't notice this error.
+
+## Design: Finishing badges   
+To be able to start on the 3D filter, the badges had to be ready so we quickly laid a focus on the badges to finalise those and move onto the 3D versions of the badges
+<img width="984" alt="Screenshot 2023-12-20 at 02 57 00" src="https://github.com/maite-l/bachelor-thesis/assets/91065881/4f1061a2-543a-4171-ac2f-6c7ecb52fa7d">
+
+## Design: 3D badges   
+
+## Design: 3D filter model   
+
+## Design: Character animations   
+
